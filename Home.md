@@ -1,11 +1,11 @@
 
 ### OVERVIEW
 
-* <a href="AboutCuriosityHacked" target="_blank" title="About Curiosity Hacked">About Curiosity Hacked</a>
-* <a href="HistoryOfCuriosityHacked" target="_blank" title="History of Curiosity Hacked">History of Curiosity Hacked</a>
-* <a href="WhatDoHSDo" target="_blank">What does Curiosity Hacked Do?</a>
-* <a href="ChExpectations" target="_blank">Expectations</a>
-* <a href="JoinCH" target="_blank">Join Curiosity Hacked</a>
+* <a href="1-a.-About-Curiosity-Hacked" target="_blank" title="About Curiosity Hacked">About Curiosity Hacked</a>
+* <a href="1-b.-History-Of-Curiosity-Hacked" target="_blank" title="History of Curiosity Hacked">History of Curiosity Hacked</a>
+* <a href="1-c.-What-Does-Curiosity-Hacked-Do" target="_blank">What does Curiosity Hacked Do?</a>
+* <a href="1-d.-Expectations" target="_blank">Expectations</a>
+* <a href="1-e.-Join-Curiosity-Hacked" target="_blank">Join Curiosity Hacked</a>
 
 
 <!--===== FOR LEADERS ============================================-->
