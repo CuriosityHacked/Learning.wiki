@@ -1,6 +1,3 @@
-
-= About Curiosity Hacked =
-
 ''<b>What is Curiosity Hacked?</b>''
 
 Curiosity Hacked (formerly Hacker Scouts) is a national nonprofit organization that focuses on STEAM education (Science, Technology, Engineering, Art, and Math). We teach by ''making'' _stuff_. Our instructors are volunteer experts and mentors from the community, who teach the basics of technical skills like soldering, sewing, computer programming, engineering, and material fabrication. The program is focused on skill-building, guiding kids through the process of conceptualizing an idea and bringing it to fruition as a product.
