@@ -4,6 +4,46 @@ Here are some ideas and projects that other Guilds have done.
 ---
 Long Term Projects
 =====
+* Design your own boardgames
+ * Really get into design desicions and game play
+ * Then design the board and make all the pieces, custom dice? Sure why not!
+* Prop replicas
+ * Pick an object from popular culture and try to recreate it
+ * The skill used by this are as varied as the creativity of the kids
+* Halloween Costumes
+ * Really get into it.. go the extra mile
+* Programming
+ * Could be anything from Scratch to C
+ * Web design? Legos? Minecraft Mods?
+ * Something that will run on the Hackerling Circuit?
+* Robots
+ * As varied as the skills of the kids and mentors and the time you want to put into it
+ * Combat robot? Line follower? Two continuous rotation servos and the Hackerling Circuit?
+ * What is a robot anyway?
+* Woodworking
+ * Hammer and nails all the way to planing and joining 
+* Fire as a tool
+ * We did this as a Summer long series
+  * What is fire?
+  * How to start it and put it out, safely..all take turns with an extinguisher
+  * Fire dancing exhibition, flame thrower toys shown off (Demonstration only)
+  * Match rockets
+  * Sugar and salt peter smoke bombs
+  * Powdered coffee creamer explosions
+  * Vice grip a model rocket motor and watch it's stages
+  * Propane torches and copper pipe soldering
+  * Propane torches and glass bead making
+  * Propane torches and glass enameling 
+  * Wood burning as art
+* 2d to 3d
+ * Start with drawings in a vector graphics program and use the design (printed , laser cut, or traced) to build a three dimensional object from cardboard or plywood.
+* Nerdy Derby
+ * Anything goes!
+* Leather working
+ * Access to a laser cutter makes cutting patterns and poking holes easy.
+* Sculpting and lost wax casting
+ * There are many low temperature melting metals you can use for casting parts that don't require furnaces.
+
 
 Short Term Projects
 =====
