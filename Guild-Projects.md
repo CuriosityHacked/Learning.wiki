@@ -1,6 +1,7 @@
 So you've got a great group of kids and you've worked your way through the [Hackerling Circuit](https://github.com/CuriosityHacked/hackerling-circuit/wiki), now what?
 
-Here are some ideas and projects that other Guilds have done.
+**Here are some ideas and projects that other Guilds have done.**
+
 ---
 Long Term Projects
 =====
