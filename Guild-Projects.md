@@ -10,8 +10,8 @@ Long Term Projects
 * Prop replicas
  * Pick an object from popular culture and try to recreate it
  * The skill used by this are as varied as the creativity of the kids
-* Halloween Costumes
- * Really get into it.. go the extra mile
+* Halloween Costumes and decoration
+ * Really get into it.. go the extra mile; it's the maker's holiday
 * Programming
  * Could be anything from Scratch to C
  * Web design? Legos? Minecraft Mods?
@@ -38,7 +38,7 @@ Long Term Projects
 * 2d to 3d
  * Start with drawings in a vector graphics program and use the design (printed , laser cut, or traced) to build a three dimensional object from cardboard or plywood.
 * Nerdy Derby
- * Anything goes!
+ * Anything goes car racing!
 * Leather working
  * Access to a laser cutter makes cutting patterns and poking holes easy.
 * Sculpting and lost wax casting
@@ -51,4 +51,5 @@ Short Term Projects
  * Start by talking about the object (usually ewaste or a garage sale find). What does it normally do? What parts would be needed to make that work? What do you expect to find inside? Are those buttons electronic or mechanical?
  * Take it apart. What tools do you need? Does it look like it was made to be taken apart? Where did the manufacturer make it easy/hard? Could the inside be dangerous? How?
  * What's inside? What's that do? What kind of part is that? Remember, you don't need to have all the answers. But help the kids ask the questions, including.. How could we find out?
-
+* Anything with popsicle sticks and a glue gun
+* Anything done for an (Open Lab)[https://github.com/CuriosityHacked/Learning/wiki/OpenLab]
