@@ -5,15 +5,15 @@
 
 <b><a href="SparksCatapults" target="_blank">Sparks Catapults and Trebuchets</a></b>
 
-<a href="SparksChemistry" target="_blank">Sparks Chemistry</a>
+<b><a href="SparksChemistry" target="_blank">Sparks Chemistry</a></b>
 
-<a href="Sparks-Cooking" target="_blank">Sparks Cooking</a>
+<b><a href="Sparks-Cooking" target="_blank">Sparks Cooking</a></b>
 
 Sparks Energy<i> - coming soon!</i>
 
 <b><a href="SparksLEDs" target="_blank">Sparks LEDs</a></b>
 
-<a href="SparksMagnets" target="_blank">Sparks Magnets</a>
+<b><a href="SparksMagnets" target="_blank">Sparks Magnets</a></b>
 
 <b><a href="SparksPrintmaking" target="_blank">Sparks Printmaking</a></b>
 
