@@ -7,6 +7,8 @@
 
 <a href="SparksChemistry" target="_blank">Sparks Chemistry</a>
 
+<a href="Sparks-Cooking" target="_blank">Sparks Cooking</a>
+
 Sparks Energy<i> - coming soon!</i>
 
 <b><a href="SparksLEDs" target="_blank">Sparks LEDs</a></b>
