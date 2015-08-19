@@ -3,10 +3,6 @@
 
 <b><a href="Sparks2Dto3D" target="_blank">Sparks 2D to 3D</a></b>
 
-Sparks Boating<i> - coming soon!</i>
-
-Sparks Cars: Derby to Go Cart<i> - coming soon!</i>
-
 <b><a href="SparksCatapults" target="_blank">Sparks Catapults and Trebuchets</a></b>
 
 <a href="SparksChemistry" target="_blank"> '''Sparks Chemistry''' </a>
