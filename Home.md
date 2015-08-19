@@ -11,13 +11,14 @@
 <!--===== FOR LEADERS ============================================-->
 
 
-### <a href="ForLeaders" target="_blank">For Leaders</a>
-* <a href="LeadersBegin" target="_blank">How To Begin</a>
-* <a href="LeadersSpace" target="_blank">Getting a Space</a>
-* <a href="LeadersFinding" target="_blank">Finding Leaders and Mentors</a>
-* <a href="LeadersParents" target="_blank">Talking to Parents</a>
-* <a href="LeadersRegistering" target="_blank">Registering Kids</a>
-* <a href="LeadersFundraising" target="_blank">Fundraising</a>
+### <a href="2--.-For-Leaders">For Leaders</a>
+* <a href="2-a.-How-to-Begin">How To Begin</a>
+* <a href="2-b.-Getting-a-Space">Getting a Space</a>
+* <a href="2-c.-Finding-Leaders">Finding Leaders and Mentors</a>
+* <a href="2-d.-Talking-to-Parents">Talking to Parents</a>
+* <a href="2-e.-Registering-Hackers">Registering Kids</a>
+* <a href="2-f.-Fundraising">Fundraising</a>
+
 
 <!--===== FOR HACKERS============================================-->
 
