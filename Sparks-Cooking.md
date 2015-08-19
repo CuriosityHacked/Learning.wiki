@@ -126,6 +126,9 @@ Keep an eye on the soup, stirring it every few minutes. Once it starts to boil, 
 ### Variations!
 This is the fun part of cooking – making the recipe your own!  Have you ever had vegetable soup at an Italian restaurant?  It’s called “minestrone,” and it often contains white beans, or small pasta noodles, or both. It also often has a LOT of tomatoes – you can add a can of diced tomatoes directly to the soup without draining them.  Add oregano to give it an Italian taste. You can also add in ground turkey, beef, or sausage to make it a heartier soup, or small pieces of cooked chicken.  Serve it with some grated parmesan cheese if you want.  Change up the vegetables for variety. If you want a thicker, creamier soup, ask an adult to help you ladle some of it (about one quarter to one third) into a food processor or blender, and pulse it until smooth, then add back into the soup and stir it up.  The blended vegetables will act like a thickener and make the soup creamy without any added milk or flour.   
  
+
+***
+
 ## Healthy Marshmallows
 There are a couple of things “wrong” with the marshmallows you can buy at the store.  First, they are full of corn syrup and refined sugar, which are high on the list of “NO!” most parents have when it comes to treats for the kids.  Second, they only come in marshmallow flavor!
 
@@ -166,55 +169,79 @@ Turn out the marshmallows onto a dusted cutting board.  Use a pizza cutter to cu
 ### Enjoy!
 Gourmet hot chocolate, anyone?  You can find easy recipes online for making your own cocoa mix, and adding your home made gourmet marshmallows would be a great touch.  Or you can make gourmet s’mores, with some specialty chocolate and your original marshmallows on some crackers.  If you want to use the marshmallows over ice cream, you can do that while they’re still soft and pourable, right after making them.  Use just like marshmallow fluff from the jar.  Gourmet S’mores and Gourmet Hot Chocolate Mix make excellent gifts!  Package s’mores with some roasting sticks from the Dollar Spot at Target, a small package of graham crackers and high-quality chocolate, and a little can of sterno for at-home campfire goodness.
 
-Why does gelatin gel? 
+## Why does gelatin gel? 
 Gelatin is made from the protein Collagen, which is to say that its molecules are made of long chains of amino acids. These are arranged in three mutually twisted chains - a sort of triple helix. Adding various chemicals will separate the collagen triple helix into individual long chains, which dissolve more easily in water and form what’s known as gelatin. When dissolved in liquid, the long chains of amino acids form a tangled network reminiscent of a big plate of spaghetti, with water molecules stuck to the spaghetti in layers. The huge surface area of all the strands means they can hold a lot of water, and because the strands are so tangled, you can pick it all up as a lump.
- 
-Pizza Sauce
+
+
+***
+
+## Pizza Sauce
 Pizza can be made on just about any bread-like, doughy surface.  English muffins, pita, tortillas, bagels, toast...  But you have to have a good sauce, slightly sweet and somewhat tangy, to hold it all together and stand up to the other toppings. This is a sauce that does not require any cooking, so it is ideal for kids to make on their own.
-Recipe :
-Ingredients	Original recipe amt	Scaled down (makes 2 8-10” pizzas)
-Tomato Paste	4 6oz Cans	1 can
-Water	12 oz	3 oz
-Hungarian Paprika	1 Tbsp	3/4 tsp
-Cumin	1 tsp	1/4 tsp
-Fresh Oregano	1/2 Tbsp	3/8 tsp
-Fresh Basil	1 Tbsp	3/4 tsp
-Garlic Powder	1/2 tsp	1/8 tsp
-Salt	1/2 tsp	1/8 tsp
+
+### Recipe :
+### Ingredients (makes 2 8-10” pizzas)
+Tomato Paste: 1 can
+Water: 3 oz
+Hungarian Paprika: 3/4 tsp
+Cumin: 1/4 tsp
+Fresh Oregano: 3/8 tsp
+Fresh Basil: 3/4 tsp
+Garlic Powder: 1/8 tsp
+Salt: 1/8 tsp
 
 
 Mix it all up and let it sit in the fridge for a few hours, or while you prepare the other toppings.  This sauce tastes better the next day, and larger batches would be perfect for canning for future use or gifting.
+
 What is Yeast, why does it do what it does? 
 Yeast are single-celled fungi. As fungi, they are related to the other fungi that people are more familiar with, including: edible mushrooms available at the supermarket, common baker’s yeast used to leaven bread, molds that ripen blue cheese, and the molds that produce antibiotics for medical and veterinary use.
+
 Yeast cells digest food to obtain energy for growth. Their favorite food is sugar in its various forms: sucrose (beet or cane sugar), fructose and glucose (found in honey, molasses, maple syrup and fruit), and maltose (derived from starch in flour).
+
 The process, alcoholic fermentation, produces useful end products, carbon dioxide (gas) and ethyl alcohol. These end products are released by the yeast cells into the surrounding liquid in the dough. In bread baking, when yeast ferments the sugars available from the flour and/or from added sugar, the carbon dioxide gas cannot escape because the dough is elastic and stretchable. As a result of this expanding gas, the dough inflates, or rises. Thus, the term “yeast-leavened breads” was added to the vocabulary of the world of baking.
+
 Video Explanation: https://youtu.be/FqxkMqsEQI0 
-Orange Marmalade and Butter
-Orange Marmalade
+
+
+***
+
+## Orange Marmalade and Butter
+
+**Orange Marmalade**
 http://www.yummly.com/recipe/external/Honeyed-Orange-Marmalade-1073932
 
-How does Pectin work? 
+### How does Pectin work? 
 Pectin is a carbohydrate found mostly in the skin and core of raw fruit. In nature, it functions as the structural "cement" that helps hold cell walls together. In solution, pectin has the ability to form a mesh that traps liquid, sets as it cools, and, in the case of jam, cradles suspended pieces of fruit. 
+
 Pectin needs partners, namely acid and sugar, to do the job of gelling properly. Acid helps extract pectin from fruit during gentle simmering and helps the gelling process, which will not take place unless the mixture is fairly acidic. If fruits (such as apricots) aren't sufficiently tart, a recipe will call for added lemon juice. 
 Sugar enhances the strength of the gel by attracting some of the water away from the pectin. In the absence of sufficient water, pectin molecules are more likely to unite with each other. Sugar also acts as a preservative, firms the structure of the fruit, and helps the jam or jelly hold its color and flavor.
 
-If for some reason the marmalade does not gel, use it as a syrup over ice cream, pancakes, or waffles!
+If for some reason the marmalade does not gel, use it as a syrup over ice cream, pancakes, or waffles!  I recommend Pomona's Pectin if you want to adjust the amount of sugar in the recipe, or use honey instead, as it will gel no matter the sugar content.
 
-Butter
+### Butter
 Use a clean jar.  Any size will work, from baby food to spaghetti sauce, but a smallish jelly jar will work best.
 Fill the jar halfway with heavy whipping cream.  You can add a pinch of salt if you want, to bring out the flavor.
 Secure the lid tightly, and SHAKE SHAKE SHAKE!  It will quickly start to come together, and if you take breaks between shaking you will see that the solids and the liquids are separating.
+
 When it’s done, the solids will be butter and the liquid will be buttermilk.  You can save the buttermilk for baking, just drain it out into another container.  And the butter is ready to eat!
 
+(Note: If you add sugar instead of salt, and don't shake it as long, you will get whipped cream.)
 
+You can make a fruit pizza with leftover pizza dough!  Use the marmalade as the "sauce" and bake, then add fresh fruit and white chocolate chips as desired!  You can make whipped cream instead of butter to top it.
  
-Gift Ideas
+***
+
+## Gift Ideas
 Homemade food items make great gifts, and many of the foods we’ve made this week would work great for holiday or teacher gifts.
-Marshmallows
+
+### Marshmallows
 Gourmet S’mores: make coffee s’mores and package with Ritz crackers and some gourmet white chocolate, roasting sticks, and a can of sterno.
+
 Other flavor combinations would be peppermint marshmallows and white chocolate, caramel marshmallows and milk chocolate, raspberry marshmallows and dark chocolate… The list goes on.  Switch up the crackers for a surprising treat, or chocolate-dip graham crackers to make them even easier to assemble.
+
 You can find recipes online for homemade cocoa recipes. You can also pipe the marshmallows into lines instead of spreading them in a pan, and when they’re dry cut them into mini marshmallows with a pizza cutter, making sure to coat them on all sides with powdered sugar and/or cocoa powder.  A mason jar filled with homemade cocoa mix and homemade peppermint mini marshmallows would make a lovely holiday gift.
-Pizza Sauce
+
+### Pizza Sauce
 Pizza sauce can be canned using the water bath method.  A small pint-sized jar of sauce gifted with a pizza stone and a pizza cutter would make a nice gift.  You can often find hard logs of uncut pepperoni that don’t require refrigeration at grocery or specialty stores, which would be nice to add to the basket along with a small jar of olives, and maybe a head of fresh garlic for ambiance.
-Marmalade and Butter
+
+### Marmalade and Butter
 Orange Marmalade, as with any jellies or jams, can be canned in a water bath canner, which is easy and inexpensive to set up.  And the butter can easily be made in a blender, mixer, or food processor (we used small jars to get the kinetic experience in class).  A tiny little quarter-pint jar of marmalade and an accompanying jar of homemade butter would be adorable in a little basket with a small baguette and maybe a coffee gift card.  The butter won’t be shelf stable and should be consumed immediately or stored in the refrigerator, but the marmalade, if canned, will keep indefinitely, and is perfect for gift baskets.  Otherwise, you can include a small ice pack (or frozen sponge in a baggie) to keep the marmalade and butter fresh until the recipient can get to a refrigerator.
