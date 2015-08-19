@@ -1,29 +1,33 @@
-
-
-<p align="center">    </p>
-
 CHEMISTRY
+(download PDF file here)
 
 == Guild Throughlines ==
-# What kinds of ideas and projects catch my attention and make me excited to explore and learn? What concepts and skills would be valuable to me?
-# What steps do I need to take in order to take charge of my own learning?
-# How can I use the resources available to meet my goals?
-# How can I share what I learn with others?
-# How will mastery of a concept or a skill assist my goals?
-# Identify goals
-# generate ideas
-# design
-# create
-# test
-# evaluate
-# redesign (and repeat 4-7 as necessary)
-# share
+
+What kinds of ideas and projects catch my attention and make me excited to explore and learn? What concepts and skills would be valuable to me?
+
+What steps do I need to take in order to take charge of my own learning?
+
+How can I use the resources available to meet my goals?
+
+How can I share what I learn with others?
+
+How will mastery of a concept or a skill assist my goals?
+
+Identify goals
+generate ideas
+design
+create
+test
+evaluate
+redesign (and repeat 4-7 as necessary)
+share
 ==  ==
 == Badge Design Process ==
 
 = More Chemistry Resources =
 
 [[http://www.rsc.org/learn-chemistry/resource/listing?searchtext=Classic+Chemistry+Experiments|http://www.rsc.org/learn-chemistry/resource/listing?searchtext=Classic+Chemistry+Experiments]]
+
 == Badge Overview ==
 
 (what is the intention of this badge? Why are we doing this? Why is it important?)
@@ -35,48 +39,13 @@ So you're asking, what is '''chemistry'''? Well... Here's our best definition: C
 Don't ask us why that matters. It just does. It matters a lot. Everything on Earth, everything in the Solar System, everything in our galaxy, and everything in the Universe is made of matter. Matter is the name that scientists have given to everything that you can touch, see, feel, or smell. [[#_ftn2|&#91;2&#93;]]
 
 == Badge Objectives ==
-# Understand what Chemistry is.
-# Understand why chemical reactions occur.
-# Formulate and test hypotheses.
-# Compare and contrast the properties of the three basic states of matter: gas, liquid and solid.
-# Demonstrate safe and proper use of chemistry equipment as needed for projects.
+Understand what Chemistry is.
+Understand why chemical reactions occur.
+Formulate and test hypotheses.
+Compare and contrast the properties of the three basic states of matter: gas, liquid and solid.
+Demonstrate safe and proper use of chemistry equipment as needed for projects.
 
-= Words to Know =
-{| border="1"
-|-
-| '''Acid''' || An acid is a compound with a pH of less than 7 that forms hydrogen ions when dissolved in water. Acids react when coming into contact with bases and some metals to form salts. 
-|-
-| '''Alloy''' || An alloy is a metallic mixture of two or more elements. Examples of alloys include brass, bronze, and steel. 
-|-
-| '''Atom''' || The atom is a basic unit of matter and the smallest unit of an element. It consists of a nucleus which is surrounded by a cloud of electrons. 
-|-
-| '''Base''' || A base is a substance with a pH higher than seven. Bases are defined as donating a pair of valence electrons. 
-|-
-| '''Bond''' || An attraction between atoms that forms chemical substances. 
-|-
-| '''Chemical Reaction''' || A process where a set of substances undergo a chemical change to form a different substance. 
-|-
-| '''Compound''' || A chemical compound is a pure substance made up of two or more elements. 
-|-
-| '''Density''' || Density is the mass per unit volume of a substance. 
-|-
-| '''Element''' || A pure chemical substance that is made up of one type of atom. Each atom in an element is defined by an atomic number which is the number of protons in the nucleus. 
-|-
-| '''Ion''' || An atom or molecule which has a negative or positive charge because the number of electrons does not equal the number of protons. 
-|-
-| '''Mixture''' || A combination of two or more substances that are not chemically combined. 
-|-
-| '''Molecule''' || A molecule is formed when two or more atoms are joined together by a chemical bond. 
-|-
-| '''PH scale''' || The pH measures the activity of the hydrogen ion in substances. If a substance has a pH less than 7 it is said to be acidic. If its pH is greater than 7 then it said to be basic or alkaline. 
-|-
-| '''Reaction''' || The process that occurs when two or more chemical substances are combined to form another chemical substance. 
-|}
 
-<p align="left" style="padding-left: 60px;">adapted from: http://www.ducksters.com/science/chemistry/glossary_and_terms.php</p>
-
-=  =
-=  =
 = Grow Crystals =
 
 (see attachment on Supersaturated Solutions)
@@ -105,8 +74,8 @@ Oobleck is a non-newtonian fluid. That is, it acts like a liquid when being pour
 
 Experiments: [[#_ftn4| '''&#91;4&#93;''' ]]
 * Roll up your sleeves and prepare to get messy! Drop your hands quickly into the Oobleck, then slowly lower your hands into it. Notice the difference!
-* Hold a handful in your open palm—<em>what happens?</em>
-* Try squeezing it in your fist or rolling it between your hands—<em>how does it behave differently?</em>
+* Hold a handful in your open palmâ€”<em>what happens?</em>
+* Try squeezing it in your fist or rolling it between your handsâ€”<em>how does it behave differently?</em>
 * Move your fingers through the mixture slowly, then try moving them faster.
 * ''What else can you do to test the mixture's properties?''
 * '''Extra:''' If you have a large plastic bin or tub, you can make a big batch of Oobleck. Multiply the quantity of each ingredient by 10 or more and mix it up. Take off your shoes and socks and try standing in the Oobleck! ''Can you walk across it without sinking in?'' Let you feet sink down and then try wiggling your toes. ''What happens?''
@@ -212,7 +181,7 @@ http://a2zhomeschooling.com/explore/chemistry_kids/chemistry_experiments_at_home
 
 [http://www.epa.gov/acidrain/education/experiments.html Acid Rain Experiments]<br /> Start with learning how to measure the pH of common substances, and then move on to determining the amount of acid in soil and streams.
 
-[http://www.madsci.org/experiments/archive/859332497.Ch.html Cabbage Juice – pH indicator]<br /> Make your own acid/base indicator by boiling red cabbage. Use the juice to pH-test different fluids.
+[http://www.madsci.org/experiments/archive/859332497.Ch.html Cabbage Juice â€“ pH indicator]<br /> Make your own acid/base indicator by boiling red cabbage. Use the juice to pH-test different fluids.
 
 [http://www.srpnet.com/education/experiments/chemistry.aspx Backyard Chemistry Experiments]<br /> Test the pH of various water samples, such as pool water, tap water, bottled water, pond water, fish tank water using a pool kit capable of testing pH and various water samples.
 <hr align="left" size="1" width="33%"></hr>
