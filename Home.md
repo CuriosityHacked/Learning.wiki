@@ -47,7 +47,7 @@ Our Open Lab projects are all Open Source. <a href="OpenLab" target="_blank"> ''
 
 * <a href="SparksAbout" target="_blank">About Sparks</a>
 * <a href="SparksFAQ" target="_blank">FAQ</a>
-* Badges/Projects
+* <a href="SparksBadges">Badges/Projects</a>
 * <a href="SparksLinks" target="_blank">Resources/Links</a>
 
 ### HackerlingCircuit
