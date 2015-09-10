@@ -54,3 +54,4 @@ Short Term Projects
  * What's inside? What's that do? What kind of part is that? Remember, you don't need to have all the answers. But help the kids ask the questions, including.. How could we find out?
 * Anything with popsicle sticks and a glue gun
 * Anything done for an [Open Lab](https://github.com/CuriosityHacked/Learning/wiki/OpenLab)
+* [Liquid Nitrogen Ice Cream](https://github.com/CuriosityHacked/Learning/wiki/Liquid-Nitrogen-LN2)
