@@ -26,5 +26,11 @@ Full requirements and activities coming soon!
 
 <a href="PyrotechnicsTwoFireworks" target="_blank">PYROTECHNICS 2: FIREWORKS</a>
 
+<a href="Matter-Badge" target="_blank">MATTER BADGE</a>
+
+<a href="Cell-Badge" target="_blank">CELL BADGE</a>
+
+
+
 
 
