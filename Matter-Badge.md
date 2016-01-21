@@ -262,11 +262,27 @@ Have Hackers work in groups of two. Have them choose an element or compound that
 
 
 
-Activity: Create an element!
+Activity: Why do metals conduct electricity? Create a lemon battery with two metals.
 
-Objective: For Hackers to have fun thinking up an element that may be intrestng or useful to humans, and create a brochure for that atom.
+Purpose: To teach Hackers how and why metals can conduct electricity.
 
-Have Hackers choose a group from the periodic table and allow them to create a new element for that group. Have them use resource books to learn about the properties of the group that they have chosen. How many electrons are in the outer shell of this group? How does that affect the reactivity of their element? Have them make up a name, describe what their element looks like in the solid state, and some of its common uses. Is it used to build things? Is it poisonous? Is it shiny? Is it found in a pure state in nature? Allow Hackers to create a piece of art describing their element. They can paint an explosion depicting its creation in space. They can create a comic showing the mining and uses of their element. They can create a superhero flip book based on a character that gets superpowers from their element. They can create a warning label of the hazards of their element. They can make a diorama showing how an ancient civilization worshipped this element. Anything is possible and accepted. Provide lots of various materials for this project! 
+Metals make up 75% of the elements. One property of metals is that they can conduct electricity. Why?
+First make sure all Hackers know what electricity is: the flow of electrons. This flow of electrons creates energy and allows work to be done. Metals can conduct electricity because in metallic bonds, the outer electrons are free and can be removed from the atom. Once removed, the electron will travel from atom to atom. A great visual for this is to hand one Hacker a lemon. The lemon is an electron. He now has more negative charge than the atom (Hacker) sitting next to him. The electron will move to this more positive atom (Hacker). Have the Hackers transfer the electron (lemon) from atom to atom (Hacker to Hacker.)
+
+Metals can conduct electricity because their outer electrons are not in a bond. The electron can be pushed out by a force. In the following experiment, the acidic lemon juice reacts with metal in the nail and frees its outer electrons. The electrons gather on the nail. Once a circuit is made between the nail and the copper penny, the electrons will travel from the nail to the penny. 
+
+This first video provides a great explanation for the science occurring in this experiment. Remind the Hackers that the metal is able to readily give up electrons to get the current going. This is why metals can conduct electricity and not something like a wax where all of the atoms are bound in strong bonds.
+
+The second video is a great instructional for the Guild leader. 
+https://www.youtube.com/watch?v=GhbuhT1GDpI
+
+
+
+https://www.youtube.com/watch?v=AY9qcDCFeVI
+
+
+
+
 
 
 
@@ -387,13 +403,15 @@ Go around the table and ask Hackers to describe a type of matter that they see. 
 Some examples of physical properties are size, shape, color, texture, boiling point, freezing point, solubility, and whether or not the matter can conduct electricity. 
 
 
-Activity: Squishy Circuits
+Activity: Use physical properties to determine whether two compounds are the same or different
 
-Objective: Hackers will see that while sugar and salt look similar, they have different physical properties because each compound is made up of different atoms that are joined if different types of bonds.
+Objective: Hackers will see that while sugar and salt look similar, they have different physical properties because each compound is made up of different atoms that are joined if different types of bonds. By looking at sugar and salt under a microscope, testing their solubility and determining whether or not they can conduct electricity, Hackers will decide whether or not these two seemingly similar crystals are the same or different compounds. 
 
 Scientist use physical properties to distinguish one type of matter from another. Let’s look at sugar and table salt. They both are white crystals, they look very similar. How can we distinguish these two seemingly similar substances from each other? We can test and see if they have the same physical properties! 
 
-Have Hackers conduct the basic squishy circuit exercise. The main point to get across is that salt, and not sugar can conduct electricity and that this property can distinguish the two very similar seeming compounds from each other. Why can salt conduct electricity and sugar can’t? Salt is held together by an ionic bond, rather than a covalent. When salt dissolves in water, the sodium and chloride atoms separate and become charged. This charge allows them to conduct electricity. Sugar is held together with very strong covalent bonds between carbon, hydrogen and oxygen. The atoms stay covalently bonded when dissolved and don’t have the ability to move an electrical current. 
+Have two bowls out, labeled A and B. Have salt in one and sugar in another. Have Hackers look at each under a microscope and test the solubility of each in cold water. Have them work in pairs and take notes of their observations. 
+
+Conductivity is a physical property. Have Hackers conduct the basic squishy circuit exercise with playdough made from sugar, and salt to (each playdough labeles A or B) to determine if both compounds conduct electricity. The main point to get across is that salt, and not sugar can conduct electricity and that this property can distinguish the two very similar seeming compounds from each other. Why can salt conduct electricity and sugar can’t? Salt is held together by an ionic bond, rather than a covalent. When salt dissolves in water, the sodium and chloride atoms separate and become charged. This charge allows them to conduct electricity. Sugar is held together with very strong covalent bonds between carbon, hydrogen and oxygen. The atoms stay covalently bonded when dissolved and don’t have the ability to move an electrical current. 
 
 Activity: Making and comparing salt and sugar crystals
 
@@ -433,18 +451,25 @@ To get an idea of what polymers look like, simply grab a pile of paper clips and
 
 Humans have developed many polymers that have become commonplace in our lives. Ever hear of plastic? Plastic is a synthetic polymer! Plastics consist of long chains of repeating carbon and hydrogen units. Yup, just a carbon and some hydrogens bonded to each other in chains of thousands, millions, of repeating units gives rise to the incredible variety of plastics in our world. But, how? One property of many plastic polymers is that once made, they can be melted, molded and then cooled again. How is this useful to our world? 
 
+Activity: Paper clip polymers
 
-Activity: Making nylon!
+Objective: For Hackers to visualize polymers
 
-Objective: To make a synthetic polymer in the lab
+Have out a pile of large silver paper clips. Each paper clip represents a monomer. Have Hackers link the monomers into long chains. How are the physical properties of this long chain different than the one monomer? have them make two chains. 
 
-There are many different polymer labs that you can do here. Choose what you like! A quick google search will yield many results. The main focus is for Hackers to realize that atoms are combining to form units, and the units are linking up in long chains to make a polymer. Many polymer activities involve Borax. It is important to note that the resulting polymer is a cross linked polymer! This means that one polymer chain links up with another and so and so on to form the product. Polymers such as glue cross link when they react with Borax. Here is a super fun activity that looks at this: http://chemistry.about.com/od/demonstrationsexperiments/ss/bounceball.htm#step1 
+Then bring out small colored paperclips. Have Hackers link one chain to another with the small paper clips. This is called cross linking. How have the properties of the chains changed? 
 
-Did you brush your teeth today? Yes? Great! You can thank nylon for those soft lovely bristles on your toothbrush, better than the pig whiskers which were used in the 1800’s. Nylon is a synthetic plastic polymer that was invented in the 1930’s. Nylon is silky, strong, waterproof and fast drying. This makes it great for outdoor gear such as tents, umbrellas and yes, your tooth brush.
 
-Make Nylon:
+Activity: Crosslink a Polymer and make a bouncy ball!
 
-http://www.hometrainingtools.com/nylon-synthesis-rope-trick-kit
+Objective: For Hackers to see how crosslinking  a polymer in chemical reaction can create a whole new type of matter with new properties. This hands on activity is also an example of a chemical reaction. 
+
+Procedure: I used this video as a guide while beta testing. The crosslinking reaction is very fast and remind the kids that the matter just went through a chemical change. 
+
+Note: Glue is a polymer. When mixed with Borax, a chemical reaction occurs and the Borax crosslinks the glue making a new form of matter, which resembles rubber. 
+
+https://www.youtube.com/watch?v=FSizo6-OFAQ
+
 
 Activity: Invent a polymer
 
