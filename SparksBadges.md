@@ -19,6 +19,8 @@ Sparks Energy<i> - coming soon!</i>
 
 <b><a href="SparksProgramming" target="_blank">Sparks Programming</a></b>
 
+<b><a href="https://docs.google.com/spreadsheets/d/1_WcuXEiXEIkv0EE1x4NFIwfjC67QM9ZNFDcXwMXChDQ/edit?usp=sharing" target="_blank">Sparks Spy Badge</a></b>
+
 <b><a href="SparksRobotics" target="_blank">Sparks Robotics</a></b>
 
 <b><a href="SparksSpaceBadgeProgram" target="_blank">Sparks Space Branch</a></b>
